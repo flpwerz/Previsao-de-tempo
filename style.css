@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: aliceblue;
+
+}
+
+.principal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    height: 100vh;
+    width: 100vw;
+    text-align: center;
+}
+
+.caixa-maior{
+    background-color: rgb(96, 199, 240);
+    width: 50%;
+    max-width: 720;
+    opacity: 0.8;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.titulo{
+    text-transform: uppercase;
+    background-color: rgb(255, 255, 255);
+    opacity: 0.8;
+    margin-top: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 1.563rem;
+}
+
+.input-cidade, .pesquisar{
+    border: none;
+    outline: none;
+    padding: 0.265rem;
+    border-radius: 25px;
+    font-size: 1.5rem;
+    background-color: #ffffff;
+    width: calc(10 - 10px);
+    text-align: center;
+
+}
+
+.pesquisar{
+    border: none;
+    outline: none;
+    padding: 0.5rem;
+    border-radius: 2rem;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    margin-top: 1rem;
+    margin-top: 1rem;
+}
+
+.pesquisar:active{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    opacity: 0.7;
+}
+
+.caixa-menor{
+    color: rgb(0, 0, 0);
+    font-size: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 20px;
+}
+.cidade, .descricao, .umidade{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.img{
+    width: 1rem;
+    border-radius: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+#icon{
+    width: 9rem;
+}
